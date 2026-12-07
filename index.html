@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A little piece of us ♡</title>
+<meta name="description" content="Nuestro pequeño rincón de recuerdos.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+:root{--paper:#f7f1e8;--cream:#fffaf2;--ink:#51443c;--muted:#907e70;--rose:#d9a9a4;--sage:#aab49b;--line:#e7dbcc;--brown:#8b6c58}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#bba995 .6px,transparent .6px);background-size:9px 9px}
+header{max-width:1120px;margin:auto;padding:26px 28px 12px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:'Playfair Display',serif;font-size:25px;font-style:italic;letter-spacing:.2px}.brand small{display:block;font:10px 'DM Sans';letter-spacing:3px;text-transform:uppercase;color:var(--muted);font-style:normal;margin-top:3px}
+.topnote{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:30px;padding:9px 14px;background:#fff9}
+nav{max-width:1120px;margin:8px auto 24px;padding:0 28px;display:flex;gap:8px;flex-wrap:wrap}
+nav button{border:1px solid var(--line);background:#fff9;color:var(--muted);padding:9px 14px;border-radius:22px;font:500 12px 'DM Sans';cursor:pointer}
+nav button.active,nav button:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+main{max-width:1064px;margin:auto;padding:0 28px 60px}
+.hero{background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:clamp(28px,6vw,64px);position:relative;overflow:hidden;box-shadow:0 12px 35px #6e55420b}
+.hero:after{content:"♡";position:absolute;right:7%;top:4%;font:100px 'Playfair Display';color:#d9a9a455;transform:rotate(13deg)}
+.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--brown)}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(42px,7vw,76px);line-height:1.03;margin:18px 0 14px;max-width:650px}
+.hero p{max-width:510px;color:var(--muted);line-height:1.8;font-size:14px}
+.scribble{font-family:'Playfair Display';font-style:italic;color:#b77f7a}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:38px 0 18px;gap:15px}.section-head h2{font-size:29px;margin:0}.section-head span{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.friend{background:var(--cream);border:1px solid var(--line);padding:12px 12px 17px;transform:rotate(var(--tilt));box-shadow:0 7px 18px #5e49350b}
+.photo{height:155px;background:linear-gradient(145deg,#ead9c9,#f3e8db);display:flex;align-items:center;justify-content:center;font:44px 'Playfair Display';color:#a77d70;position:relative}
+.photo:after{content:"";position:absolute;inset:8px;border:1px solid #ffffff80}
+.friend h3{text-align:center;margin:13px 0 3px;font-size:22px}.friend p{text-align:center;margin:0;color:var(--muted);font-size:11px}
+.paper{background:var(--cream);border:1px solid var(--line);padding:22px;border-radius:5px}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:16px}
+.note{background:#f1e6d8;padding:20px;transform:rotate(-1deg);font-family:'Playfair Display';font-style:italic;font-size:18px;line-height:1.5}
+.tag{display:inline-block;background:#e9d4d0;color:#805e58;padding:5px 10px;border-radius:20px;font-size:10px;margin-bottom:10px}
+.map{height:190px;border-radius:5px;background:linear-gradient(135deg,#dce0d0,#f0e6d7);display:flex;align-items:center;justify-content:space-around;text-align:center;color:#5d6856}
+.pin{font-size:27px}.map strong{display:block;font:20px 'Playfair Display';margin-top:8px}.map small{font-size:11px}
+.page{display:none}.page.active{display:block}
+.empty{padding:42px 20px;text-align:center;color:var(--muted);background:#fff8;border:1px dashed #d8c8b7;border-radius:5px}
+.empty b{display:block;font:23px 'Playfair Display';color:var(--ink);margin-bottom:8px}
+footer{text-align:center;padding:20px;color:#a18e7f;font:italic 15px 'Playfair Display'}
+@media(max-width:760px){header{padding:20px 18px}.topnote{display:none}nav{padding:0 18px}main{padding:0 18px 45px}.grid{grid-template-columns:repeat(2,1fr)}.photo{height:130px}.two{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="brand">A little piece of us <small>four girls · one friendship · many stories</small></div><div class="topnote">hecho con cariño, para nosotras ♡</div></header>
+<nav aria-label="Navegación">
+<button class="active" data-page="inicio">Inicio</button><button data-page="amigas">Nuestras amigas</button><button data-page="recuerdos">Nuestros recuerdos</button><button data-page="diarios">Nuestros diarios</button><button data-page="cartas">Cartas para nosotras</button><button data-page="calendario">Calendario</button><button data-page="lugares">¿Dónde estamos?</button>
+</nav>
+<main>
+<section class="page active" id="inicio">
+<div class="hero"><div class="kicker">un lugarcito para volver siempre</div><h1>La distancia no cambia <span class="scribble">lo nuestro.</span></h1><p>Cuatro amigas, distintas aventuras y un montón de historias que todavía nos quedan por vivir. Este es nuestro pequeño rincón para guardar todo lo que no queremos olvidar.</p><div class="scribble">con amor, Pame, Maki, Moni & Karla ♡</div></div>
+<div class="section-head"><h2>Nuestras cuatro esquinitas</h2><span>juntas, aunque estemos lejos</span></div>
+<div class="grid">
+<div class="friend" style="--tilt:-2deg"><div class="photo">P ♡</div><h3>Pame</h3><p>Rennes, Francia · @pame</p></div>
+<div class="friend" style="--tilt:1.5deg"><div class="photo">M ♡</div><h3>Maki</h3><p>Rennes, Francia · @maki</p></div>
+<div class="friend" style="--tilt:-1deg"><div class="photo">M ♡</div><h3>Moni</h3><p>México · @moni</p></div>
+<div class="friend" style="--tilt:2deg"><div class="photo">K ♡</div><h3>Karla</h3><p>México · @karla</p></div>
+</div>
+<div class="two"><div class="note">“No importa cuántos kilómetros haya entre nosotras; siempre vamos a encontrar la forma de estar cerquita.”</div><div class="paper"><span class="tag">nuestro pequeño recordatorio</span><h3 style="font-size:23px;margin:0 0 8px">Esto apenas comienza...</h3><p style="font-size:13px;line-height:1.7;color:var(--muted);margin:0">Aquí guardaremos fotos, cartas, planes, días especiales y todas esas pequeñas cosas que hacen nuestra amistad tan nuestra.</p></div></div>
+</section>
+<section class="page" id="amigas"><div class="section-head"><h2>Nuestras amigas</h2><span>cuatro historias, un mismo equipo</span></div><div class="grid">
+<div class="friend"><div class="photo">P ♡</div><h3>Pame</h3><p>Rennes, Francia</p></div><div class="friend"><div class="photo">M ♡</div><h3>Maki</h3><p>Rennes, Francia</p></div><div class="friend"><div class="photo">M ♡</div><h3>Moni</h3><p>México</p></div><div class="friend"><div class="photo">K ♡</div><h3>Karla</h3><p>México</p></div></div></section>
+<section class="page" id="recuerdos"><div class="section-head"><h2>Nuestros recuerdos</h2><span>cada foto merece quedarse</span></div><div class="empty"><b>Este álbum espera sus primeras fotos ♡</b>Muy pronto podremos llenar esta pared de Polaroids, videos y momentos juntas.</div></section>
+<section class="page" id="diarios"><div class="section-head"><h2>Nuestros diarios</h2><span>lo que queremos contar</span></div><div class="empty"><b>Un espacio para escribir sin prisa</b>Cada una tendrá su rinconcito para guardar pensamientos, anécdotas y días inolvidables.</div></section>
+<section class="page" id="cartas"><div class="section-head"><h2>Cartas para nosotras</h2><span>palabras que se quedan</span></div><div class="empty"><b>Hay cartas que abrazan a la distancia</b>Dejen aquí mensajitos para una amiga o para las cuatro.</div></section>
+<section class="page" id="calendario"><div class="section-head"><h2>Nuestro calendario</h2><span>fechas para recordar y contar los días</span></div><div class="empty"><b>Próximamente, muchos planes ♡</b>Cumpleaños, viajes, visitas, videollamadas y fechas especiales.</div></section>
+<section class="page" id="lugares"><div class="section-head"><h2>¿Dónde estamos?</h2><span>lejos en el mapa, cerca en el corazón</span></div><div class="map"><div><div class="pin">📍</div><strong>Rennes</strong><small>Pame & Maki · Francia</small></div><div style="font-size:28px">♡</div><div><div class="pin">📍</div><strong>México</strong><small>Moni & Karla</small></div></div><p style="font-size:12px;color:var(--muted);text-align:center">Las ubicaciones son referencias generales, no seguimiento en tiempo real.</p></section>
+</main>
+<footer>our friendship, in little pieces ♡</footer>
+<script>
+document.querySelectorAll('nav button').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b===btn));
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===btn.dataset.page));
+ window.scrollTo({top:0,behavior:'smooth'});
+}));
+</script>
+</body></html>
